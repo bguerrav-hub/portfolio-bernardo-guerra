@@ -240,6 +240,17 @@ body {
   object-position: top;
 }
 
+.project-thumb--portrait {
+  height: 220px;
+  padding: 14px 0;
+}
+
+.project-thumb--portrait img {
+  width: auto;
+  height: 100%;
+  object-fit: contain;
+}
+
 .project-body { padding: 20px; }
 
 .project-body h3 { margin: 0 0 8px; font-size: 1.1rem; }
