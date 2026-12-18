@@ -250,6 +250,16 @@ body {
   object-position: top;
 }
 
+.project-thumb--logo {
+  background: #f70209;
+  padding: 12px;
+}
+
+.project-thumb--logo img {
+  object-fit: contain;
+  object-position: center;
+}
+
 .project-thumb--portrait {
   height: 220px;
   padding: 14px 0;
